@@ -1,0 +1,40 @@
+name: Sync gear from Notion
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # every day around 4–5 AM Central
+  workflow_dispatch: # lets you run it any time from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-notion
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Pull gear list from Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: node scripts/sync-notion.mjs
+
+      - name: Commit gear.json if it changed
+        run: |
+          if git diff --quiet -- gear.json && git ls-files --error-unmatch gear.json >/dev/null 2>&1; then
+            echo "Gear list unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add gear.json
+          git commit -m "Sync gear list from Notion"
+          git push

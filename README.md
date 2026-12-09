@@ -13,6 +13,7 @@ A simple web app for tracking my camera and video equipment: what I own, what it
 - Filter by category or status, and sort by name, category, value, or newest
 - Pack check: tick off gear as it goes in the bag, then "Unpack all" after the shoot
 - Export a JSON backup or a CSV, and import a backup on another device
+- Refresh from Notion: pulls the current Notion equipment list into the app (only when the app is opened in Claude with the Notion connector)
 - Works on phone and desktop, in light and dark mode
 
 ## Files
@@ -24,9 +25,20 @@ A simple web app for tracking my camera and video equipment: what I own, what it
 
 ## How data is saved
 
-The list is stored in the browser on each device. It does not sync between devices or back to Notion. To move the list or keep it safe, use **Export backup** and then **Import backup** on the other device.
+The list is stored in the browser on each device. It does not sync between devices, and it never writes back to Notion. When the app is opened in Claude, the **Refresh from Notion** button pulls in the latest list from Notion; on GitHub Pages that button is hidden. To move the list or keep it safe, use **Export backup** and then **Import backup** on the other device.
 
 The first time the app opens on a new device, it loads the gear list that came from Notion.
+
+## Notion sync
+
+A GitHub Action (`.github/workflows/sync-notion.yml`) pulls the Equipment Inventory list from Notion every morning and saves it as `gear.json`. The live site reads that file when it opens, so new or removed gear in Notion shows up on its own. Statuses you set in the app (checked out, needs repair, missing) and your pack check are kept.
+
+One-time setup:
+
+1. Go to https://www.notion.so/profile/integrations, create an internal integration, and copy its token.
+2. In Notion, open the Equipment Inventory database, click **•••** → **Connections**, and add that integration.
+3. In this repo, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `NOTION_TOKEN` and paste the token.
+4. Go to **Actions → Sync gear from Notion → Run workflow** to sync right away.
 
 ## Hosting
 
