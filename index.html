@@ -319,7 +319,8 @@ const CATMAP={"Cameras":"Camera","Grip & Support":"Support"};
 let mcp=null;
 const strip=s=>String(s??"").replace(/<[^>]*>/g,"").trim();
 function fromNotion(r){
-  const pid=(String(r.url||"").split("/p/")[1]||"").split("?")[0];
+  const ids=String(r.url||"").split("?")[0].replace(/-/g,"").match(/[0-9a-f]{32}/gi);
+  const pid=ids?ids[ids.length-1].toLowerCase():strip(r.NAME);
   const c=strip(r.CATEGORY), cat=CATMAP[c]||(CATS.includes(c)?c:"Other");
   const serial=strip(r["Serial Number"]);
   const notes=[strip(r.DESCRIBTION),
@@ -366,6 +367,23 @@ $("refreshBtn").onclick=async()=>{
   }catch(err){$("syncNote").textContent=errMsg(err);toast("Refresh didn't go through")}
   finally{b.disabled=false;b.textContent="Refresh from Notion"}
 };
+// On the live site: pick up the list the nightly GitHub Action pulled from Notion (gear.json)
+(async()=>{
+  const urls=["https://raw.githubusercontent.com/dejunnet/Claude/main/gear.json","gear.json"];
+  for(const u of urls){
+    try{
+      const r=await fetch(u+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)continue;
+      const feed=await r.json();if(!feed||!Array.isArray(feed.results)||!feed.results.length)continue;
+      let last=null;try{last=localStorage.getItem(KEY+"-feed")}catch(e){}
+      if(last!==feed.generated_at){
+        const res=merge(feed.results);save();render();
+        try{localStorage.setItem(KEY+"-feed",feed.generated_at);localStorage.setItem(KEY+"-synced",feed.generated_at)}catch(e){}
+        if(last&&(res.added||res.removed))toast(`Updated from Notion (${res.added} new, ${res.removed} removed)`);
+      }
+      showSync(feed.generated_at);return;
+    }catch(e){}
+  }
+})();
 if(window.claude&&typeof window.claude.use==="function"){
   window.claude.use("mcp").then(m=>{if(m){mcp=m;$("refreshBtn").hidden=false}}).catch(()=>{});
 }

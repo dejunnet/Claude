@@ -29,6 +29,17 @@ The list is stored in the browser on each device. It does not sync between devic
 
 The first time the app opens on a new device, it loads the gear list that came from Notion.
 
+## Notion sync
+
+A GitHub Action (`.github/workflows/sync-notion.yml`) pulls the Equipment Inventory list from Notion every morning and saves it as `gear.json`. The live site reads that file when it opens, so new or removed gear in Notion shows up on its own. Statuses you set in the app (checked out, needs repair, missing) and your pack check are kept.
+
+One-time setup:
+
+1. Go to https://www.notion.so/profile/integrations, create an internal integration, and copy its token.
+2. In Notion, open the Equipment Inventory database, click **•••** → **Connections**, and add that integration.
+3. In this repo, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `NOTION_TOKEN` and paste the token.
+4. Go to **Actions → Sync gear from Notion → Run workflow** to sync right away.
+
 ## Hosting
 
 The site runs on GitHub Pages. In the repo, go to **Settings → Pages** and set the source to **Deploy from a branch → main → / (root)**. Any change to `index.html` goes live a minute or two after it's committed.
