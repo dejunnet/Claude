@@ -23,7 +23,7 @@
     "serial": "3383020",
     "value": 3898,
     "qty": 1,
-    "notes": "Bought 2022-08-24. Warranty to 2023-08-24"
+    "notes": "Bought 2022-08-24"
   },
   {
     "id": "notion-3",
@@ -75,7 +75,7 @@
     "serial": "2115115",
     "value": 248,
     "qty": 1,
-    "notes": "Bought 2019-11-07. Warranty to 2020-11-07"
+    "notes": "Bought 2019-11-07"
   },
   {
     "id": "notion-7",
@@ -88,7 +88,7 @@
     "serial": "812262",
     "value": 0,
     "qty": 1,
-    "notes": "Kit Lens. Bought 2019-11-07. Warranty to 2020-11-07"
+    "notes": "Kit Lens. Bought 2019-11-07"
   },
   {
     "id": "notion-8",
@@ -101,7 +101,7 @@
     "serial": "1896238",
     "value": 2595,
     "qty": 1,
-    "notes": "Bought 2020-10-13. Warranty to 2021-10-13"
+    "notes": "Bought 2020-10-13"
   },
   {
     "id": "notion-9",
@@ -114,7 +114,7 @@
     "serial": "1839027",
     "value": 2298,
     "qty": 1,
-    "notes": "Bought 2022-08-31. Warranty to 2022-08-31"
+    "notes": "Bought 2022-08-31"
   },
   {
     "id": "notion-10",
@@ -127,7 +127,7 @@
     "serial": "1812095",
     "value": 898,
     "qty": 1,
-    "notes": "Bought 2020-01-07. Warranty to 2021-01-07"
+    "notes": "Bought 2020-01-07"
   },
   {
     "id": "notion-11",
@@ -140,7 +140,7 @@
     "serial": "3N6SH9TR060PVL",
     "value": 999,
     "qty": 1,
-    "notes": "Name says RS2 but model says RS3. Check which one you have. Bought 2020-10-15. Warranty to 2021-10-15"
+    "notes": "Name says RS2 but model says RS3. Check which one you have. Bought 2020-10-15"
   },
   {
     "id": "notion-12",
@@ -153,7 +153,7 @@
     "serial": "",
     "value": 239,
     "qty": 1,
-    "notes": "Bought 2022-06-27. Warranty to 2023-06-27"
+    "notes": "Bought 2022-06-27"
   },
   {
     "id": "notion-13",
@@ -166,7 +166,7 @@
     "serial": "",
     "value": 1287,
     "qty": 1,
-    "notes": "Bought 2021-11-29. Warranty to 2022-11-29"
+    "notes": "Bought 2021-11-29"
   },
   {
     "id": "notion-14",
@@ -179,6 +179,6 @@
     "serial": "",
     "value": 1299,
     "qty": 1,
-    "notes": "Bought 2021-11-25. Warranty to 2022-11-25"
+    "notes": "Bought 2021-11-25"
   }
 ]
