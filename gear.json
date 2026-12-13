@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:27:52.808Z",
+  "generated_at": "2026-12-13T02:00:22.878Z",
   "results": [
     {
       "url": "https://app.notion.com/p/32mm-Arcana-1-5x-Anamorphic-431e1a3b9d448086b8dcf8ba5b6e968b",
@@ -10,7 +10,7 @@
       "MODEL": "Arcana 32mm t2.1",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2026-11-28",
-      "DESCRIBTION": "Anamorphic",
+      "DESCRIBTION": "Cine Lens",
       "NAME": "32mm Arcana 1.5x Anamorphic"
     },
     {
@@ -22,7 +22,7 @@
       "MODEL": "Arcana 45mm t2.1",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2026-12-08",
-      "DESCRIBTION": "Anamorphic",
+      "DESCRIBTION": "Cine Lens",
       "NAME": "45mm Arcana 1.5x Anamorphic"
     },
     {
@@ -34,7 +34,7 @@
       "MODEL": "Arcana 75mm t/2.1",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2026-12-08",
-      "DESCRIBTION": "Anamorphic",
+      "DESCRIBTION": "Cine Lens",
       "NAME": "75mm Arcana 1.5x Anamorphic"
     },
     {
@@ -49,13 +49,48 @@
       "NAME": "A9III"
     },
     {
+      "url": "https://app.notion.com/p/Amaran-Verg-Max-434e1a3b9d448061b35eec4d4446953a",
+      "PURCHASE PRICE": "$220",
+      "CATEGORY": "Lighting",
+      "Serial Number": "",
+      "BRAND": "Amaran",
+      "MODEL": "Verg Max",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-06-30",
+      "DESCRIBTION": "Light Panel",
+      "NAME": "Amaran Verg Max"
+    },
+    {
+      "url": "https://app.notion.com/p/Atomos-Ninja-V-434e1a3b9d448009870bc4b7baf4e64e",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "ANJVFQ1JSD",
+      "BRAND": "Atomos",
+      "MODEL": "Ninja V",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2023-12-12",
+      "DESCRIBTION": "Recorder",
+      "NAME": "Atomos Ninja V"
+    },
+    {
+      "url": "https://app.notion.com/p/DJI-OSMO-Pocket-3-434e1a3b9d44800eb200e81a5a327683",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Camera",
+      "Serial Number": "5WTGNCP0025TF6",
+      "BRAND": "DJI",
+      "MODEL": "OSMO Pocket 3",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-08-11",
+      "DESCRIBTION": "BTS Camera",
+      "NAME": "DJI OSMO Pocket 3"
+    },
+    {
       "url": "https://app.notion.com/p/E-50mm-F1-8-OSS-4651a98440294bc6b03aa4510bfb5218",
       "PURCHASE PRICE": "$248",
       "CATEGORY": "Lens",
       "Serial Number": "2115115",
       "BRAND": "Sony",
       "MODEL": "50mm F1.8",
-      "date:WARRANTY DATE:start": "2020-11-07",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2019-11-07",
       "DESCRIBTION": "",
@@ -68,7 +103,6 @@
       "Serial Number": "1812095",
       "BRAND": "Sony",
       "MODEL": "20mm F1.8 G",
-      "date:WARRANTY DATE:start": "2021-01-07",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2020-01-07",
       "DESCRIBTION": "",
@@ -81,24 +115,10 @@
       "Serial Number": "1839027",
       "BRAND": "Sony",
       "MODEL": "24-70mm F2.8 GM II",
-      "date:WARRANTY DATE:start": "2022-08-31",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2022-08-31",
       "DESCRIBTION": "",
       "NAME": "FE 24-70mm F2.8 GM II"
-    },
-    {
-      "url": "https://app.notion.com/p/FE-28-70mm-F3-5-5-6-OSS-e809877778b24697bfe0c8610b020261",
-      "PURCHASE PRICE": "$0",
-      "CATEGORY": "Lens",
-      "Serial Number": "812262",
-      "BRAND": "Sony",
-      "MODEL": "28-70mm F3.5-5.6",
-      "date:WARRANTY DATE:start": "2020-11-07",
-      "STATUS": "In Use",
-      "date:PURCHASE DATE:start": "2019-11-07",
-      "DESCRIBTION": "Kit Lens",
-      "NAME": "FE 28-70mm F3.5-5.6 OSS"
     },
     {
       "url": "https://app.notion.com/p/FE-50-150mm-F2-GM-424e1a3b9d4480638902feb9c951ba93",
@@ -125,17 +145,88 @@
       "NAME": "FE 85mm f/1.4 GM II"
     },
     {
-      "url": "https://app.notion.com/p/Ronin-RS2-ef6083b1b9384840b2f3a2f28e3f6309",
+      "url": "https://app.notion.com/p/Focus-Rat-Steady-Bag-434e1a3b9d448093b718db9d60a5d602",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "n/a",
+      "BRAND": "Focus Rat",
+      "MODEL": "Mini Bag",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2024-11-13",
+      "DESCRIBTION": "",
+      "NAME": "Focus Rat Steady Bag"
+    },
+    {
+      "url": "https://app.notion.com/p/Godox-X3-Pro-434e1a3b9d44801cb503e9579a98248a",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Accessory",
+      "Serial Number": "25J00313387",
+      "BRAND": "Godox",
+      "MODEL": "X3 Pro",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-05-27",
+      "DESCRIBTION": "Flash Trigger",
+      "NAME": "Godox X3 Pro"
+    },
+    {
+      "url": "https://app.notion.com/p/Ifootage-Shark-Slider-Nano-II-434e1a3b9d44808d9f24de515d8dcac9",
+      "PURCHASE PRICE": "$862",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "",
+      "BRAND": "Ifootage",
+      "MODEL": "Shark Slider Nano II",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-06-29",
+      "DESCRIBTION": "",
+      "NAME": "Ifootage Shark Slider Nano II"
+    },
+    {
+      "url": "https://app.notion.com/p/PortKeys-LH7P-434e1a3b9d448085aa49c3197f7a1de0",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "026680",
+      "BRAND": "PortKeys",
+      "MODEL": "LH7P",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2024-12-12",
+      "DESCRIBTION": "Monitor",
+      "NAME": "PortKeys LH7P"
+    },
+    {
+      "url": "https://app.notion.com/p/Ronin-RS3-ef6083b1b9384840b2f3a2f28e3f6309",
       "PURCHASE PRICE": "$999",
       "CATEGORY": "Grip & Support",
       "Serial Number": "3N6SH9TR060PVL",
       "BRAND": "Ronin",
       "MODEL": "RS3",
-      "date:WARRANTY DATE:start": "2021-10-15",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2020-10-15",
       "DESCRIBTION": "Notion title says 'Ronin RS2' but MODEL field says 'RS3' -- please verify actual model (app photo was sourced as DJI RS 3).",
-      "NAME": "Ronin RS2"
+      "NAME": "Ronin RS3"
+    },
+    {
+      "url": "https://app.notion.com/p/Sakk-Pack-V2-52L-Cinema-Camera-Backpack-434e1a3b9d448081b4d4d17ef429f2b1",
+      "PURCHASE PRICE": "$239",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "",
+      "BRAND": "Sakk",
+      "MODEL": "Pack V2 52L",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2025-12-12",
+      "DESCRIBTION": "Bag",
+      "NAME": "Sakk Pack V2 52L Cinema Camera Backpack"
+    },
+    {
+      "url": "https://app.notion.com/p/Sennheiser-MKE-600-Shotgun-Microphone-434e1a3b9d448091a2aef9c857e76d36",
+      "PURCHASE PRICE": "$349",
+      "CATEGORY": "Audio",
+      "Serial Number": "",
+      "BRAND": "Sennheiser",
+      "MODEL": "MKE 600",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-08-21",
+      "DESCRIBTION": "",
+      "NAME": "Sennheiser MKE 600 Shotgun Microphone"
     },
     {
       "url": "https://app.notion.com/p/Sony-A7RVI-424e1a3b9d448016bd16f043fb392216",
@@ -146,7 +237,7 @@
       "MODEL": "A7RVI",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2026-10-01",
-      "DESCRIBTION": "",
+      "DESCRIBTION": "Photo Camera",
       "NAME": "Sony A7RVI"
     },
     {
@@ -156,7 +247,6 @@
       "Serial Number": "3383020",
       "BRAND": "Sony",
       "MODEL": "FX3",
-      "date:WARRANTY DATE:start": "2023-08-24",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2022-08-24",
       "DESCRIBTION": "",
@@ -174,13 +264,24 @@
       "NAME": "Sony FX30"
     },
     {
+      "url": "https://app.notion.com/p/TC-1-Wireless-Timecode-Generator-434e1a3b9d4480b7974be4d093cd6136",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Audio",
+      "Serial Number": "",
+      "BRAND": "Deity",
+      "MODEL": "TC-1",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2025-10-16",
+      "DESCRIBTION": "",
+      "NAME": "TC-1 Wireless Timecode Generator"
+    },
+    {
       "url": "https://app.notion.com/p/Tilta-Basic-Ring-Grip-9d9e30a478b14b3caaa9c2a7f55ecc9b",
       "PURCHASE PRICE": "$239",
       "CATEGORY": "Grip & Support",
       "Serial Number": "n/a",
       "BRAND": "Tilta",
       "MODEL": "Basic Ring",
-      "date:WARRANTY DATE:start": "2023-06-27",
       "STATUS": "In Use",
       "date:PURCHASE DATE:start": "2022-06-27",
       "DESCRIBTION": "",
@@ -193,8 +294,7 @@
       "Serial Number": "n/a",
       "BRAND": "Tilta",
       "MODEL": "Float Gimbal Support",
-      "date:WARRANTY DATE:start": "2022-11-29",
-      "STATUS": "In Use",
+      "STATUS": "Stored",
       "date:PURCHASE DATE:start": "2021-11-29",
       "DESCRIBTION": "",
       "NAME": "Tilta Float"
@@ -206,8 +306,7 @@
       "Serial Number": "n/a",
       "BRAND": "Tilta",
       "MODEL": "Hydra Alien Arm",
-      "date:WARRANTY DATE:start": "2022-11-25",
-      "STATUS": "In Use",
+      "STATUS": "Stored",
       "date:PURCHASE DATE:start": "2021-11-25",
       "DESCRIBTION": "",
       "NAME": "Tilta Hydra Alien Arm"
@@ -219,9 +318,33 @@
       "Serial Number": "",
       "BRAND": "Tilta",
       "MODEL": "Sony E to ARRI PL",
-      "STATUS": "",
+      "STATUS": "In Use",
       "DESCRIBTION": "",
       "NAME": "Tilta Nucleus Autofocus Adapter"
+    },
+    {
+      "url": "https://app.notion.com/p/Tilta-Nucleus-II-434e1a3b9d44808188c4fefc7c7e9abc",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "n/a",
+      "BRAND": "Tilta",
+      "MODEL": "Nucleus -NII",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2023-09-04",
+      "DESCRIBTION": "Powered Focus Wheel",
+      "NAME": "Tilta Nucleus II"
+    },
+    {
+      "url": "https://app.notion.com/p/YoloBox-Mini-434e1a3b9d4480c2928fdc36166f939b",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Grip & Support",
+      "Serial Number": "N9M900A32JYE090300217",
+      "BRAND": "YoloLiv",
+      "MODEL": "YoloBox Mini",
+      "STATUS": "Stored",
+      "date:PURCHASE DATE:start": "2025-12-12",
+      "DESCRIBTION": "Live Streaming",
+      "NAME": "YoloBox Mini"
     }
   ]
 }
