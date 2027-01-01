@@ -76,6 +76,10 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .item.retired .tape{background:var(--line);color:var(--muted)}
 .value{font-weight:600}
 .edit{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.88rem;padding:0}
+.rowbtns{display:flex;gap:14px}
+.edit.del{color:var(--repair)}
+.edit.del.armed,.btn.danger.armed{font-weight:700;text-decoration:none}
+.btn.danger.armed{background:var(--repair);color:#fff}
 
 .empty{text-align:center;padding:48px 16px;border:2px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
 .empty .tape{margin-bottom:10px}
@@ -247,7 +251,7 @@ function render(){
       <div class="side">
         <button class="status s-${i.status}" type="button" data-cycle="${i.id}" title="Tap to change status">${STATUS[i.status]}</button>
         ${i.value?`<span class="value">${money(i.value*i.qty)}</span>`:""}
-        <button class="edit" type="button" data-edit="${i.id}">Edit</button>
+        <span class="rowbtns"><button class="edit" type="button" data-edit="${i.id}">Edit</button><button class="edit del" type="button" data-del="${i.id}" aria-label="Delete ${esc(i.name)}">Delete</button></span>
       </div>
     </li>`).join("");
 }
@@ -256,7 +260,7 @@ function openDialog(item){
   editing=item?item.id:null;
   const f=$("form");f.reset();
   $("dlgTitle").textContent=item?"Edit gear":"Add gear";
-  $("delBtn").hidden=!item;
+  $("delBtn").hidden=!item;$("delBtn").classList.remove("armed");$("delBtn").textContent="Delete";
   if(item){for(const k of ["name","cat","status","brand","serial","notes"]) f.elements[k].value=item[k]||"";
     f.elements.value.value=item.value||"";f.elements.qty.value=item.qty||1;}
   else if(cat) f.elements.cat.value=cat;
@@ -273,9 +277,24 @@ $("form").addEventListener("submit",e=>{
   else{items.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),added:Date.now(),packed:false,...data});toast("Gear added")}
   save();render();
 });
+// Delete: tap once to arm, tap again within 4 seconds to delete (the Claude viewer blocks confirm dialogs)
+const DELKEY=KEY+"-deleted";
+function deletedSet(){try{return new Set(JSON.parse(localStorage.getItem(DELKEY)||"[]"))}catch(e){return new Set()}}
+function deleteItem(id){
+  const it=items.find(i=>i.id===id);if(!it)return;
+  if(it.notion||String(it.id).startsWith("notion-")){ // remember it so a Notion sync doesn't bring it back
+    const d=deletedSet();d.add(it.notion||("name:"+it.name.trim()));try{localStorage.setItem(DELKEY,JSON.stringify([...d]))}catch(e){}
+  }
+  items=items.filter(i=>i.id!==id);save();render();toast(`${it.name} deleted`);
+}
+function armed(btn,label){
+  if(btn.classList.contains("armed")){clearTimeout(btn._t);return true}
+  btn.classList.add("armed");btn.textContent="Tap again to delete";
+  btn._t=setTimeout(()=>{btn.classList.remove("armed");btn.textContent=label},4000);return false;
+}
 $("delBtn").onclick=()=>{
-  const it=items.find(i=>i.id===editing);
-  if(it && confirm(`Delete ${it.name}?`)){items=items.filter(i=>i.id!==editing);save();$("dlg").close();render();toast("Gear deleted")}
+  const b=$("delBtn");if(!armed(b,"Delete"))return;
+  b.classList.remove("armed");b.textContent="Delete";$("dlg").close();deleteItem(editing);
 };
 
 $("list").addEventListener("click",e=>{
@@ -283,6 +302,7 @@ $("list").addEventListener("click",e=>{
   if(t.dataset.cycle){const it=items.find(i=>i.id===t.dataset.cycle);
     it.status=ORDER[(ORDER.indexOf(it.status)+1)%ORDER.length];save();render();}
   if(t.dataset.edit) openDialog(items.find(i=>i.id===t.dataset.edit));
+  if(t.dataset.del && armed(t,"Delete")) deleteItem(t.dataset.del);
 });
 $("list").addEventListener("change",e=>{
   if(e.target.dataset.pack){items.find(i=>i.id===e.target.dataset.pack).packed=e.target.checked;save();render();}
@@ -333,8 +353,9 @@ function fromNotion(r){
     value:Math.round(parseFloat(strip(r["PURCHASE PRICE"]).replace(/[^0-9.]/g,""))||0),notes};
 }
 function merge(rows){
-  const keep=new Set();let added=0;
+  const keep=new Set(),gone=deletedSet();let added=0;
   for(const n of rows.map(fromNotion)){
+    if(gone.has(n.notion)||gone.has("name:"+n.name)){const x=items.find(i=>i.notion===n.notion);if(x)items=items.filter(i=>i!==x);continue}
     const {retired,...f}=n;
     let it=items.find(i=>i.notion===n.notion)||items.find(i=>!i.notion&&String(i.id).startsWith("notion-")&&!keep.has(i.id)&&((n.serial&&i.serial===n.serial)||i.name.trim()===n.name));
     if(it){Object.assign(it,f);it.status=retired?"retired":(it.status==="retired"?"ready":it.status)}
