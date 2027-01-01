@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:00:22.878Z",
+  "generated_at": "2027-01-01T15:14:30.456Z",
   "results": [
     {
       "url": "https://app.notion.com/p/32mm-Arcana-1-5x-Anamorphic-431e1a3b9d448086b8dcf8ba5b6e968b",
@@ -71,6 +71,18 @@
       "date:PURCHASE DATE:start": "2023-12-12",
       "DESCRIBTION": "Recorder",
       "NAME": "Atomos Ninja V"
+    },
+    {
+      "url": "https://app.notion.com/p/Blackmagic-Pyxis-6k-448e1a3b9d448033a4f2fdd0610c377f",
+      "PURCHASE PRICE": "",
+      "CATEGORY": "Camera",
+      "Serial Number": "15426398",
+      "BRAND": "Blackmagic",
+      "MODEL": "Pyxis 6K",
+      "STATUS": "In Use",
+      "date:PURCHASE DATE:start": "2026-12-17",
+      "DESCRIBTION": "Main Cam",
+      "NAME": "Blackmagic Pyxis 6k"
     },
     {
       "url": "https://app.notion.com/p/DJI-OSMO-Pocket-3-434e1a3b9d44800eb200e81a5a327683",
@@ -231,7 +243,7 @@
     {
       "url": "https://app.notion.com/p/Sony-A7RVI-424e1a3b9d448016bd16f043fb392216",
       "PURCHASE PRICE": "$4,499.99",
-      "CATEGORY": "Cameras",
+      "CATEGORY": "",
       "Serial Number": "1360392",
       "BRAND": "Sony",
       "MODEL": "A7RVI",
